@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/cron/cancelar-vencidos", "schedule": "0 9 * * *" }
+  ]
+}

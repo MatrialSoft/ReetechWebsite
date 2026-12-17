@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<g id="cintura"><rect id="cintura_contorno" x="5.1" y="0.0" width="1013.8" height="122.9" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="delantero_der"><rect id="delantero_der_contorno" x="5.1" y="122.9" width="250.9" height="896.0" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="delantero_izq"><rect id="delantero_izq_contorno" x="256.0" y="122.9" width="250.9" height="896.0" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="trasero_izq"><rect id="trasero_izq_contorno" x="517.1" y="122.9" width="250.9" height="896.0" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="trasero_der"><rect id="trasero_der_contorno" x="768.0" y="122.9" width="250.9" height="896.0" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="areas">
+<rect id="numero_short" x="65.3" y="427.9" width="80.3" height="203.8" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+</g>
+</svg>

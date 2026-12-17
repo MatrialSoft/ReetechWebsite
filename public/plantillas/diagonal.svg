@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect id="zona_1" x="0" y="0" width="1024" height="1024" fill="#ffffff"/>
+  <path id="zona_3" fill="#111827" d="M0 300L300 0h70L0 370zM512 300L812 0h70L512 370z"/>
+  <path id="zona_2" fill="#dc2626" d="M0 370L370 0h110L0 480zM512 370L882 0h110L512 480z"/>
+</svg>

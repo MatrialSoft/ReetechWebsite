@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<g id="frente"><rect id="frente_contorno" x="5.1" y="0.0" width="501.8" height="737.3" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="espalda"><rect id="espalda_contorno" x="517.1" y="0.0" width="501.8" height="737.3" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="manga_izq"><rect id="manga_izq_contorno" x="363.5" y="757.8" width="348.2" height="261.1" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="manga_der"><rect id="manga_der_contorno" x="5.1" y="757.8" width="348.2" height="261.1" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="cuello"><rect id="cuello_contorno" x="732.2" y="757.8" width="286.7" height="122.9" fill="none" stroke="#94a3b8" stroke-width="2"/></g>
+<g id="areas">
+<rect id="escudo" x="306.2" y="147.5" width="80.3" height="95.8" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+<rect id="numero_frente" x="125.5" y="147.5" width="80.3" height="95.8" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+<rect id="sponsor_frente" x="115.5" y="294.9" width="281.0" height="103.2" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+<rect id="nombre_espalda" x="617.5" y="118.0" width="301.1" height="59.0" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+<rect id="numero_espalda" x="657.6" y="191.7" width="220.8" height="221.2" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="8 6"/>
+</g>
+</svg>
